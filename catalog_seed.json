@@ -1,0 +1,1577 @@
+[
+  {
+    "id": "banana",
+    "name": "Banana",
+    "size": "1 dozen",
+    "price": 60,
+    "category": "Fresh Food",
+    "subcategory": "Fruit",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 15,
+      "Lakeside": 20,
+      "Station Road": 12
+    }
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "size": "1 kg",
+    "price": 180,
+    "category": "Fresh Food",
+    "subcategory": "Fruit",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 15,
+      "Lakeside": 11,
+      "Station Road": 8
+    }
+  },
+  {
+    "id": "lemon",
+    "name": "Lemon",
+    "size": "4 pieces",
+    "price": 20,
+    "category": "Fresh Food",
+    "subcategory": "Fruit",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 30,
+      "Lakeside": 20,
+      "Station Road": 25
+    }
+  },
+  {
+    "id": "coconut",
+    "name": "Coconut",
+    "size": "1 piece",
+    "price": 35,
+    "category": "Fresh Food",
+    "subcategory": "Fruit",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 25,
+      "Lakeside": 18,
+      "Station Road": 22
+    }
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "size": "1 kg",
+    "price": 40,
+    "category": "Fresh Food",
+    "subcategory": "Vegetables",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 24,
+      "Lakeside": 18,
+      "Station Road": 30
+    }
+  },
+  {
+    "id": "onion",
+    "name": "Onion",
+    "size": "1 kg",
+    "price": 35,
+    "category": "Fresh Food",
+    "subcategory": "Vegetables",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 40,
+      "Lakeside": 22,
+      "Station Road": 35
+    }
+  },
+  {
+    "id": "potato",
+    "name": "Potato",
+    "size": "1 kg",
+    "price": 30,
+    "category": "Fresh Food",
+    "subcategory": "Vegetables",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 30,
+      "Lakeside": 25,
+      "Station Road": 28
+    }
+  },
+  {
+    "id": "spinach",
+    "name": "Spinach",
+    "size": "1 bunch",
+    "price": 25,
+    "category": "Fresh Food",
+    "subcategory": "Vegetables",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 12,
+      "Lakeside": 8,
+      "Station Road": 14
+    }
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "size": "500 g",
+    "price": 30,
+    "category": "Fresh Food",
+    "subcategory": "Vegetables",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 18,
+      "Lakeside": 0,
+      "Station Road": 16
+    }
+  },
+  {
+    "id": "cauli",
+    "name": "Cauliflower",
+    "size": "1 piece",
+    "price": 40,
+    "category": "Fresh Food",
+    "subcategory": "Vegetables",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 0,
+      "Lakeside": 5,
+      "Station Road": 9
+    }
+  },
+  {
+    "id": "ginger",
+    "name": "Ginger",
+    "size": "100 g",
+    "price": 20,
+    "category": "Fresh Food",
+    "subcategory": "Vegetables",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 20,
+      "Lakeside": 15,
+      "Station Road": 18
+    }
+  },
+  {
+    "id": "garlic",
+    "name": "Garlic",
+    "size": "100 g",
+    "price": 25,
+    "category": "Fresh Food",
+    "subcategory": "Vegetables",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 16,
+      "Lakeside": 12,
+      "Station Road": 20
+    }
+  },
+  {
+    "id": "chicken",
+    "name": "Chicken curry cut",
+    "size": "500 g",
+    "price": 145,
+    "category": "Fresh Food",
+    "subcategory": "Meat & Seafood",
+    "nonVeg": true,
+    "photo": "",
+    "stock": {
+      "Central Market": 6,
+      "Lakeside": 10,
+      "Station Road": 0
+    }
+  },
+  {
+    "id": "fish",
+    "name": "Rohu fish",
+    "size": "500 g",
+    "price": 190,
+    "category": "Fresh Food",
+    "subcategory": "Meat & Seafood",
+    "nonVeg": true,
+    "photo": "",
+    "stock": {
+      "Central Market": 4,
+      "Lakeside": 0,
+      "Station Road": 6
+    }
+  },
+  {
+    "id": "prawns",
+    "name": "Prawns",
+    "size": "250 g",
+    "price": 260,
+    "category": "Fresh Food",
+    "subcategory": "Meat & Seafood",
+    "nonVeg": true,
+    "photo": "",
+    "stock": {
+      "Central Market": 31,
+      "Lakeside": 16,
+      "Station Road": 25
+    }
+  },
+  {
+    "id": "bread",
+    "name": "Whole wheat bread",
+    "size": "400 g",
+    "price": 55,
+    "category": "Fresh Food",
+    "subcategory": "Bakery",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 13,
+      "Lakeside": 21,
+      "Station Road": 6
+    }
+  },
+  {
+    "id": "buns",
+    "name": "Burger buns",
+    "size": "4 pieces",
+    "price": 45,
+    "category": "Fresh Food",
+    "subcategory": "Bakery",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 20,
+      "Lakeside": 6,
+      "Station Road": 9
+    }
+  },
+  {
+    "id": "cake",
+    "name": "Plain cake",
+    "size": "250 g",
+    "price": 90,
+    "category": "Fresh Food",
+    "subcategory": "Bakery",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 27,
+      "Lakeside": 11,
+      "Station Road": 0
+    }
+  },
+  {
+    "id": "milk",
+    "name": "Milk",
+    "size": "500 ml",
+    "price": 28,
+    "category": "Fresh Food",
+    "subcategory": "Dairy & Eggs",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 50,
+      "Lakeside": 40,
+      "Station Road": 45
+    }
+  },
+  {
+    "id": "curd",
+    "name": "Curd",
+    "size": "400 g",
+    "price": 35,
+    "category": "Fresh Food",
+    "subcategory": "Dairy & Eggs",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 20,
+      "Lakeside": 15,
+      "Station Road": 18
+    }
+  },
+  {
+    "id": "paneer",
+    "name": "Paneer",
+    "size": "200 g",
+    "price": 90,
+    "category": "Fresh Food",
+    "subcategory": "Dairy & Eggs",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 12,
+      "Lakeside": 0,
+      "Station Road": 8
+    }
+  },
+  {
+    "id": "eggs",
+    "name": "Eggs",
+    "size": "12 pieces",
+    "price": 84,
+    "category": "Fresh Food",
+    "subcategory": "Dairy & Eggs",
+    "nonVeg": true,
+    "photo": "",
+    "stock": {
+      "Central Market": 30,
+      "Lakeside": 20,
+      "Station Road": 4
+    }
+  },
+  {
+    "id": "butter",
+    "name": "Butter",
+    "size": "100 g",
+    "price": 58,
+    "category": "Fresh Food",
+    "subcategory": "Dairy & Eggs",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 14,
+      "Lakeside": 10,
+      "Station Road": 12
+    }
+  },
+  {
+    "id": "cheese",
+    "name": "Cheese slices",
+    "size": "200 g",
+    "price": 130,
+    "category": "Fresh Food",
+    "subcategory": "Dairy & Eggs",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 19,
+      "Lakeside": 21,
+      "Station Road": 8
+    }
+  },
+  {
+    "id": "rice",
+    "name": "Basmati rice",
+    "size": "1 kg",
+    "price": 110,
+    "category": "Groceries",
+    "subcategory": "Rice, Atta & Dal",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 25,
+      "Lakeside": 20,
+      "Station Road": 22
+    }
+  },
+  {
+    "id": "toor",
+    "name": "Toor dal",
+    "size": "1 kg",
+    "price": 150,
+    "category": "Groceries",
+    "subcategory": "Rice, Atta & Dal",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 18,
+      "Lakeside": 12,
+      "Station Road": 15
+    }
+  },
+  {
+    "id": "moong",
+    "name": "Moong dal",
+    "size": "1 kg",
+    "price": 130,
+    "category": "Groceries",
+    "subcategory": "Rice, Atta & Dal",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 14,
+      "Lakeside": 0,
+      "Station Road": 10
+    }
+  },
+  {
+    "id": "atta",
+    "name": "Wheat atta",
+    "size": "5 kg",
+    "price": 245,
+    "category": "Groceries",
+    "subcategory": "Rice, Atta & Dal",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 12,
+      "Lakeside": 9,
+      "Station Road": 10
+    }
+  },
+  {
+    "id": "sugar",
+    "name": "Sugar",
+    "size": "1 kg",
+    "price": 48,
+    "category": "Groceries",
+    "subcategory": "Rice, Atta & Dal",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 25,
+      "Lakeside": 20,
+      "Station Road": 22
+    }
+  },
+  {
+    "id": "oil",
+    "name": "Sunflower oil",
+    "size": "1 L",
+    "price": 140,
+    "category": "Groceries",
+    "subcategory": "Oils & Ghee",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 20,
+      "Lakeside": 14,
+      "Station Road": 16
+    }
+  },
+  {
+    "id": "mustard",
+    "name": "Mustard oil",
+    "size": "1 L",
+    "price": 175,
+    "category": "Groceries",
+    "subcategory": "Oils & Ghee",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 10,
+      "Lakeside": 8,
+      "Station Road": 0
+    }
+  },
+  {
+    "id": "ghee",
+    "name": "Cow ghee",
+    "size": "500 ml",
+    "price": 330,
+    "category": "Groceries",
+    "subcategory": "Oils & Ghee",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 12,
+      "Lakeside": 6,
+      "Station Road": 9
+    }
+  },
+  {
+    "id": "almonds",
+    "name": "Almonds",
+    "size": "250 g",
+    "price": 260,
+    "category": "Groceries",
+    "subcategory": "Dry Fruits & Seeds",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 15,
+      "Lakeside": 10,
+      "Station Road": 12
+    }
+  },
+  {
+    "id": "cashews",
+    "name": "Cashews",
+    "size": "250 g",
+    "price": 280,
+    "category": "Groceries",
+    "subcategory": "Dry Fruits & Seeds",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 9,
+      "Lakeside": 0,
+      "Station Road": 8
+    }
+  },
+  {
+    "id": "raisins",
+    "name": "Raisins",
+    "size": "250 g",
+    "price": 110,
+    "category": "Groceries",
+    "subcategory": "Dry Fruits & Seeds",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 20,
+      "Lakeside": 14,
+      "Station Road": 16
+    }
+  },
+  {
+    "id": "chia",
+    "name": "Chia seeds",
+    "size": "150 g",
+    "price": 160,
+    "category": "Groceries",
+    "subcategory": "Dry Fruits & Seeds",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 6,
+      "Lakeside": 5,
+      "Station Road": 0
+    }
+  },
+  {
+    "id": "poha",
+    "name": "Thick poha",
+    "size": "500 g",
+    "price": 55,
+    "category": "Groceries",
+    "subcategory": "Breakfast",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 22,
+      "Lakeside": 18,
+      "Station Road": 20
+    }
+  },
+  {
+    "id": "oats",
+    "name": "Rolled oats",
+    "size": "1 kg",
+    "price": 175,
+    "category": "Groceries",
+    "subcategory": "Breakfast",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 14,
+      "Lakeside": 10,
+      "Station Road": 12
+    }
+  },
+  {
+    "id": "flakes",
+    "name": "Corn flakes",
+    "size": "475 g",
+    "price": 190,
+    "category": "Groceries",
+    "subcategory": "Breakfast",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 8,
+      "Lakeside": 0,
+      "Station Road": 7
+    }
+  },
+  {
+    "id": "noodles",
+    "name": "Instant noodles",
+    "size": "280 g",
+    "price": 56,
+    "category": "Groceries",
+    "subcategory": "Instant Food",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 30,
+      "Lakeside": 24,
+      "Station Road": 26
+    }
+  },
+  {
+    "id": "upma",
+    "name": "Upma mix",
+    "size": "200 g",
+    "price": 60,
+    "category": "Groceries",
+    "subcategory": "Instant Food",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 12,
+      "Lakeside": 9,
+      "Station Road": 0
+    }
+  },
+  {
+    "id": "khichdi",
+    "name": "Ready khichdi",
+    "size": "300 g",
+    "price": 85,
+    "category": "Groceries",
+    "subcategory": "Instant Food",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 10,
+      "Lakeside": 8,
+      "Station Road": 11
+    }
+  },
+  {
+    "id": "pasta",
+    "name": "Penne pasta",
+    "size": "500 g",
+    "price": 95,
+    "category": "Groceries",
+    "subcategory": "Pasta & Canned",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 27,
+      "Lakeside": 16,
+      "Station Road": 21
+    }
+  },
+  {
+    "id": "chickpeas",
+    "name": "Canned chickpeas",
+    "size": "400 g",
+    "price": 70,
+    "category": "Groceries",
+    "subcategory": "Pasta & Canned",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 9,
+      "Lakeside": 21,
+      "Station Road": 24
+    }
+  },
+  {
+    "id": "cancorn",
+    "name": "Canned sweet corn",
+    "size": "400 g",
+    "price": 80,
+    "category": "Groceries",
+    "subcategory": "Pasta & Canned",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 16,
+      "Lakeside": 6,
+      "Station Road": 5
+    }
+  },
+  {
+    "id": "beans",
+    "name": "Baked beans",
+    "size": "450 g",
+    "price": 120,
+    "category": "Groceries",
+    "subcategory": "Pasta & Canned",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 23,
+      "Lakeside": 11,
+      "Station Road": 8
+    }
+  },
+  {
+    "id": "ketchup",
+    "name": "Tomato ketchup",
+    "size": "500 g",
+    "price": 95,
+    "category": "Groceries",
+    "subcategory": "Sauces & Spreads",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 16,
+      "Lakeside": 12,
+      "Station Road": 14
+    }
+  },
+  {
+    "id": "pbutter",
+    "name": "Peanut butter",
+    "size": "340 g",
+    "price": 180,
+    "category": "Groceries",
+    "subcategory": "Sauces & Spreads",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 8,
+      "Lakeside": 7,
+      "Station Road": 0
+    }
+  },
+  {
+    "id": "mayo",
+    "name": "Mayonnaise",
+    "size": "250 g",
+    "price": 85,
+    "category": "Groceries",
+    "subcategory": "Sauces & Spreads",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 11,
+      "Lakeside": 9,
+      "Station Road": 10
+    }
+  },
+  {
+    "id": "salt",
+    "name": "Salt",
+    "size": "1 kg",
+    "price": 22,
+    "category": "Groceries",
+    "subcategory": "Spices & Salt",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 40,
+      "Lakeside": 30,
+      "Station Road": 35
+    }
+  },
+  {
+    "id": "turmeric",
+    "name": "Turmeric powder",
+    "size": "100 g",
+    "price": 30,
+    "category": "Groceries",
+    "subcategory": "Spices & Salt",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 20,
+      "Lakeside": 15,
+      "Station Road": 18
+    }
+  },
+  {
+    "id": "chilli",
+    "name": "Chilli powder",
+    "size": "100 g",
+    "price": 40,
+    "category": "Groceries",
+    "subcategory": "Spices & Salt",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 18,
+      "Lakeside": 14,
+      "Station Road": 16
+    }
+  },
+  {
+    "id": "masala",
+    "name": "Garam masala",
+    "size": "50 g",
+    "price": 55,
+    "category": "Groceries",
+    "subcategory": "Spices & Salt",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 15,
+      "Lakeside": 10,
+      "Station Road": 12
+    }
+  },
+  {
+    "id": "cumin",
+    "name": "Cumin seeds",
+    "size": "100 g",
+    "price": 48,
+    "category": "Groceries",
+    "subcategory": "Spices & Salt",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 12,
+      "Lakeside": 10,
+      "Station Road": 9
+    }
+  },
+  {
+    "id": "biscuit",
+    "name": "Tea biscuits",
+    "size": "150 g",
+    "price": 30,
+    "category": "Groceries",
+    "subcategory": "Snacks",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 30,
+      "Lakeside": 25,
+      "Station Road": 28
+    }
+  },
+  {
+    "id": "chips",
+    "name": "Banana chips",
+    "size": "200 g",
+    "price": 70,
+    "category": "Groceries",
+    "subcategory": "Snacks",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 9,
+      "Lakeside": 9,
+      "Station Road": 0
+    }
+  },
+  {
+    "id": "bhujia",
+    "name": "Bhujia",
+    "size": "200 g",
+    "price": 60,
+    "category": "Groceries",
+    "subcategory": "Snacks",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 25,
+      "Lakeside": 6,
+      "Station Road": 19
+    }
+  },
+  {
+    "id": "tea",
+    "name": "Tea leaves",
+    "size": "250 g",
+    "price": 120,
+    "category": "Drinks & Frozen",
+    "subcategory": "Tea & Coffee",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 15,
+      "Lakeside": 12,
+      "Station Road": 14
+    }
+  },
+  {
+    "id": "greentea",
+    "name": "Green tea",
+    "size": "25 bags",
+    "price": 150,
+    "category": "Drinks & Frozen",
+    "subcategory": "Tea & Coffee",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 10,
+      "Lakeside": 8,
+      "Station Road": 9
+    }
+  },
+  {
+    "id": "coffee",
+    "name": "Filter coffee",
+    "size": "100 g",
+    "price": 130,
+    "category": "Drinks & Frozen",
+    "subcategory": "Tea & Coffee",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 10,
+      "Lakeside": 8,
+      "Station Road": 9
+    }
+  },
+  {
+    "id": "ojuice",
+    "name": "Orange juice",
+    "size": "1 L",
+    "price": 110,
+    "category": "Drinks & Frozen",
+    "subcategory": "Juices & Soft Drinks",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 28,
+      "Lakeside": 6,
+      "Station Road": 9
+    }
+  },
+  {
+    "id": "cola",
+    "name": "Cola",
+    "size": "750 ml",
+    "price": 45,
+    "category": "Drinks & Frozen",
+    "subcategory": "Juices & Soft Drinks",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 10,
+      "Lakeside": 11,
+      "Station Road": 0
+    }
+  },
+  {
+    "id": "cwater",
+    "name": "Coconut water",
+    "size": "200 ml",
+    "price": 40,
+    "category": "Drinks & Frozen",
+    "subcategory": "Juices & Soft Drinks",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 17,
+      "Lakeside": 16,
+      "Station Road": 15
+    }
+  },
+  {
+    "id": "fbiryani",
+    "name": "Frozen veg biryani",
+    "size": "350 g",
+    "price": 180,
+    "category": "Drinks & Frozen",
+    "subcategory": "Frozen Meals",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 24,
+      "Lakeside": 21,
+      "Station Road": 18
+    }
+  },
+  {
+    "id": "fparatha",
+    "name": "Frozen paratha",
+    "size": "5 pieces",
+    "price": 120,
+    "category": "Drinks & Frozen",
+    "subcategory": "Frozen Meals",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 31,
+      "Lakeside": 6,
+      "Station Road": 21
+    }
+  },
+  {
+    "id": "fpeas",
+    "name": "Frozen green peas",
+    "size": "500 g",
+    "price": 85,
+    "category": "Drinks & Frozen",
+    "subcategory": "Frozen Vegetables",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 13,
+      "Lakeside": 11,
+      "Station Road": 24
+    }
+  },
+  {
+    "id": "fcorn",
+    "name": "Frozen sweet corn",
+    "size": "500 g",
+    "price": 95,
+    "category": "Drinks & Frozen",
+    "subcategory": "Frozen Vegetables",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 20,
+      "Lakeside": 16,
+      "Station Road": 5
+    }
+  },
+  {
+    "id": "vice",
+    "name": "Vanilla ice cream",
+    "size": "500 ml",
+    "price": 160,
+    "category": "Drinks & Frozen",
+    "subcategory": "Desserts",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 27,
+      "Lakeside": 0,
+      "Station Road": 8
+    }
+  },
+  {
+    "id": "cice",
+    "name": "Chocolate ice cream",
+    "size": "500 ml",
+    "price": 180,
+    "category": "Drinks & Frozen",
+    "subcategory": "Desserts",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 9,
+      "Lakeside": 6,
+      "Station Road": 11
+    }
+  },
+  {
+    "id": "kulfi",
+    "name": "Kulfi sticks",
+    "size": "4 pieces",
+    "price": 120,
+    "category": "Drinks & Frozen",
+    "subcategory": "Desserts",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 16,
+      "Lakeside": 11,
+      "Station Road": 14
+    }
+  },
+  {
+    "id": "dishwash",
+    "name": "Dish wash liquid",
+    "size": "500 ml",
+    "price": 110,
+    "category": "Home & Cleaning",
+    "subcategory": "Kitchen",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 23,
+      "Lakeside": 16,
+      "Station Road": 17
+    }
+  },
+  {
+    "id": "ktowel",
+    "name": "Kitchen towel",
+    "size": "2 rolls",
+    "price": 130,
+    "category": "Home & Cleaning",
+    "subcategory": "Kitchen",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 30,
+      "Lakeside": 21,
+      "Station Road": 20
+    }
+  },
+  {
+    "id": "scrubber",
+    "name": "Steel scrubber",
+    "size": "3 pieces",
+    "price": 40,
+    "category": "Home & Cleaning",
+    "subcategory": "Kitchen",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 12,
+      "Lakeside": 6,
+      "Station Road": 0
+    }
+  },
+  {
+    "id": "detergent",
+    "name": "Detergent powder",
+    "size": "1 kg",
+    "price": 130,
+    "category": "Home & Cleaning",
+    "subcategory": "Laundry",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 19,
+      "Lakeside": 11,
+      "Station Road": 26
+    }
+  },
+  {
+    "id": "softener",
+    "name": "Fabric softener",
+    "size": "800 ml",
+    "price": 210,
+    "category": "Home & Cleaning",
+    "subcategory": "Laundry",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 26,
+      "Lakeside": 16,
+      "Station Road": 7
+    }
+  },
+  {
+    "id": "floorcl",
+    "name": "Floor cleaner",
+    "size": "1 L",
+    "price": 190,
+    "category": "Home & Cleaning",
+    "subcategory": "Cleaning",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 8,
+      "Lakeside": 21,
+      "Station Road": 10
+    }
+  },
+  {
+    "id": "toiletcl",
+    "name": "Toilet cleaner",
+    "size": "500 ml",
+    "price": 95,
+    "category": "Home & Cleaning",
+    "subcategory": "Cleaning",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 15,
+      "Lakeside": 0,
+      "Station Road": 13
+    }
+  },
+  {
+    "id": "glasscl",
+    "name": "Glass cleaner",
+    "size": "500 ml",
+    "price": 110,
+    "category": "Home & Cleaning",
+    "subcategory": "Cleaning",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 22,
+      "Lakeside": 11,
+      "Station Road": 16
+    }
+  },
+  {
+    "id": "garbage",
+    "name": "Garbage bags",
+    "size": "30 pieces",
+    "price": 80,
+    "category": "Home & Cleaning",
+    "subcategory": "Household",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 29,
+      "Lakeside": 16,
+      "Station Road": 19
+    }
+  },
+  {
+    "id": "ledbulb",
+    "name": "LED bulb",
+    "size": "1 piece",
+    "price": 90,
+    "category": "Home & Cleaning",
+    "subcategory": "Household",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 11,
+      "Lakeside": 21,
+      "Station Road": 22
+    }
+  },
+  {
+    "id": "napkins",
+    "name": "Paper napkins",
+    "size": "100 pieces",
+    "price": 60,
+    "category": "Home & Cleaning",
+    "subcategory": "Household",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 18,
+      "Lakeside": 6,
+      "Station Road": 25
+    }
+  },
+  {
+    "id": "soap",
+    "name": "Bathing soap",
+    "size": "4 pieces",
+    "price": 150,
+    "category": "Health & Personal Care",
+    "subcategory": "Toiletries",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 25,
+      "Lakeside": 11,
+      "Station Road": 6
+    }
+  },
+  {
+    "id": "toothpaste",
+    "name": "Toothpaste",
+    "size": "200 g",
+    "price": 110,
+    "category": "Health & Personal Care",
+    "subcategory": "Toiletries",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 32,
+      "Lakeside": 16,
+      "Station Road": 9
+    }
+  },
+  {
+    "id": "shampoo",
+    "name": "Shampoo",
+    "size": "340 ml",
+    "price": 280,
+    "category": "Health & Personal Care",
+    "subcategory": "Toiletries",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 14,
+      "Lakeside": 21,
+      "Station Road": 0
+    }
+  },
+  {
+    "id": "handwash",
+    "name": "Hand wash",
+    "size": "250 ml",
+    "price": 99,
+    "category": "Health & Personal Care",
+    "subcategory": "Toiletries",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 21,
+      "Lakeside": 6,
+      "Station Road": 15
+    }
+  },
+  {
+    "id": "facewash",
+    "name": "Face wash",
+    "size": "100 ml",
+    "price": 180,
+    "category": "Health & Personal Care",
+    "subcategory": "Beauty",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 28,
+      "Lakeside": 0,
+      "Station Road": 18
+    }
+  },
+  {
+    "id": "lotion",
+    "name": "Body lotion",
+    "size": "400 ml",
+    "price": 290,
+    "category": "Health & Personal Care",
+    "subcategory": "Beauty",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 10,
+      "Lakeside": 16,
+      "Station Road": 21
+    }
+  },
+  {
+    "id": "bandage",
+    "name": "Bandage strips",
+    "size": "20 pieces",
+    "price": 60,
+    "category": "Health & Personal Care",
+    "subcategory": "First Aid",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 17,
+      "Lakeside": 21,
+      "Station Road": 24
+    }
+  },
+  {
+    "id": "antiseptic",
+    "name": "Antiseptic liquid",
+    "size": "100 ml",
+    "price": 85,
+    "category": "Health & Personal Care",
+    "subcategory": "First Aid",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 24,
+      "Lakeside": 6,
+      "Station Road": 5
+    }
+  },
+  {
+    "id": "sanitiser",
+    "name": "Hand sanitiser",
+    "size": "200 ml",
+    "price": 99,
+    "category": "Health & Personal Care",
+    "subcategory": "First Aid",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 31,
+      "Lakeside": 11,
+      "Station Road": 8
+    }
+  },
+  {
+    "id": "bwipes",
+    "name": "Baby wipes",
+    "size": "72 pieces",
+    "price": 190,
+    "category": "Health & Personal Care",
+    "subcategory": "Baby",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 13,
+      "Lakeside": 16,
+      "Station Road": 11
+    }
+  },
+  {
+    "id": "diapers",
+    "name": "Baby diapers",
+    "size": "24 pieces",
+    "price": 420,
+    "category": "Health & Personal Care",
+    "subcategory": "Baby",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 20,
+      "Lakeside": 21,
+      "Station Road": 14
+    }
+  },
+  {
+    "id": "bpowder",
+    "name": "Baby powder",
+    "size": "200 g",
+    "price": 150,
+    "category": "Health & Personal Care",
+    "subcategory": "Baby",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 27,
+      "Lakeside": 6,
+      "Station Road": 17
+    }
+  },
+  {
+    "id": "blocks",
+    "name": "Building blocks",
+    "size": "60 pieces",
+    "price": 350,
+    "category": "Kids, School & Books",
+    "subcategory": "Toys",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 9,
+      "Lakeside": 11,
+      "Station Road": 20
+    }
+  },
+  {
+    "id": "toycar",
+    "name": "Toy car",
+    "size": "1 piece",
+    "price": 199,
+    "category": "Kids, School & Books",
+    "subcategory": "Toys",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 16,
+      "Lakeside": 0,
+      "Station Road": 0
+    }
+  },
+  {
+    "id": "softtoy",
+    "name": "Soft toy",
+    "size": "1 piece",
+    "price": 420,
+    "category": "Kids, School & Books",
+    "subcategory": "Toys",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 23,
+      "Lakeside": 21,
+      "Station Road": 26
+    }
+  },
+  {
+    "id": "notebooks",
+    "name": "Notebooks",
+    "size": "6 pieces",
+    "price": 180,
+    "category": "Kids, School & Books",
+    "subcategory": "School Supplies",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 30,
+      "Lakeside": 6,
+      "Station Road": 7
+    }
+  },
+  {
+    "id": "pencilbox",
+    "name": "Pencil box",
+    "size": "1 piece",
+    "price": 150,
+    "category": "Kids, School & Books",
+    "subcategory": "School Supplies",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 12,
+      "Lakeside": 11,
+      "Station Road": 10
+    }
+  },
+  {
+    "id": "pens",
+    "name": "Pens",
+    "size": "10 pieces",
+    "price": 100,
+    "category": "Kids, School & Books",
+    "subcategory": "School Supplies",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 19,
+      "Lakeside": 16,
+      "Station Road": 13
+    }
+  },
+  {
+    "id": "storybook",
+    "name": "Story book",
+    "size": "1 piece",
+    "price": 199,
+    "category": "Kids, School & Books",
+    "subcategory": "Books",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 26,
+      "Lakeside": 21,
+      "Station Road": 16
+    }
+  },
+  {
+    "id": "colbook",
+    "name": "Colouring book",
+    "size": "1 piece",
+    "price": 120,
+    "category": "Kids, School & Books",
+    "subcategory": "Books",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 8,
+      "Lakeside": 6,
+      "Station Road": 19
+    }
+  },
+  {
+    "id": "alphabet",
+    "name": "Alphabet book",
+    "size": "1 piece",
+    "price": 150,
+    "category": "Kids, School & Books",
+    "subcategory": "Books",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 15,
+      "Lakeside": 11,
+      "Station Road": 22
+    }
+  },
+  {
+    "id": "crayons",
+    "name": "Crayons",
+    "size": "24 shades",
+    "price": 90,
+    "category": "Kids, School & Books",
+    "subcategory": "Art & Craft",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 22,
+      "Lakeside": 16,
+      "Station Road": 25
+    }
+  },
+  {
+    "id": "watercol",
+    "name": "Water colours",
+    "size": "12 shades",
+    "price": 130,
+    "category": "Kids, School & Books",
+    "subcategory": "Art & Craft",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 29,
+      "Lakeside": 0,
+      "Station Road": 6
+    }
+  },
+  {
+    "id": "craftpaper",
+    "name": "Craft paper",
+    "size": "50 sheets",
+    "price": 110,
+    "category": "Kids, School & Books",
+    "subcategory": "Art & Craft",
+    "nonVeg": false,
+    "photo": "",
+    "stock": {
+      "Central Market": 11,
+      "Lakeside": 6,
+      "Station Road": 9
+    }
+  }
+]
